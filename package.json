@@ -1,0 +1,11 @@
+{
+  "name": "saltcorn-ai-embed",
+  "version": "0.1.0",
+  "description": "Vector embedding and semantic search for Saltcorn — embed any text field and search by meaning",
+  "main": "index.js",
+  "keywords": ["saltcorn", "plugin", "ai", "embeddings", "vector", "semantic-search", "openai"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@saltcorn/data": ">=1.0.0"
+  }
+}
